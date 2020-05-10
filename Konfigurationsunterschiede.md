@@ -10,5 +10,3 @@ Wenn man diese Ausgabe später wieder importieren möchte:
 cp -avf .myconfig .config
 make defconfig
 ```
-
-Der am Ende erscheinende Make-Fehler scheint normal zu sein. (Oder bekommt man den irgendwie weg?)
