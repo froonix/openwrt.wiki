@@ -9,7 +9,7 @@ Wichtige Punkte, die man bei der Systemplanung berücksichtigen sollte:
 
 Das eigentliche Upgrade ist dann sehr einfach:
 
-* Image im Git-Repository bzw. mit dem Imagebuilder bauen. (`make`)
+* Image im Git-Repository bzw. mit dem Imagebuilder bauen. (Siehe: [Build erstellen](../Build-erstellen))
 * Komprimierte Imagedatei mit `scp` nach `/tmp` oder auf die Datenpartition zum Gerät kopieren.
 * Upgrade ausführen: `sysupgrade -k -v /tmp/openwrt-x86-64-combined-ext4.img.gz`
 * Das System startet nach dem Upgrade automatisch neu.
