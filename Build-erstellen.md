@@ -3,6 +3,9 @@ git fetch upstream
 git checkout "fnx/host/<H>"
 git merge "v19.07.<N>"
 
+# git mergetool
+# git commit
+
 cp -avf .myconfig .config
 make defconfig
 
@@ -14,6 +17,7 @@ make menuconfig # Update version!
 
 make
 
+git commit "Build v19.07.<N>-fnx+<H><R>" .myconfig
 git tag "v19.07.<N>-fnx+<H><R>"
 git push && git push --tags
 # Edit release at GitHub.
