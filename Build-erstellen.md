@@ -15,7 +15,7 @@ make defconfig
 make menuconfig # Update version!
 ./scripts/diffconfig.sh > .myconfig
 
-make
+time make -j$(nproc)
 
 git commit -m "Build v19.07.<N>-fnx+<H><R>" .myconfig
 git tag "v19.07.<N>-fnx+<H><R>"
