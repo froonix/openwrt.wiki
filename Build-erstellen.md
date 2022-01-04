@@ -6,11 +6,11 @@ git merge "v19.07.<N>"
 # git mergetool
 # git commit
 
-cp -avf .myconfig .config
-make defconfig
-
 ./scripts/feeds update -a
 ./scripts/feeds install -a
+
+cp -avf .myconfig .config
+make defconfig
 
 make menuconfig # Update version!
 ./scripts/diffconfig.sh > .myconfig
